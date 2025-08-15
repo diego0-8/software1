@@ -1,0 +1,109 @@
+[15-Aug-2025 19:00:10 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:00:11 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:00:13 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:00:14 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:00:17 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:00:38 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:00:38 Europe/Berlin] Error en crearGestion: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[15-Aug-2025 19:00:38 Europe/Berlin] Datos recibidos: {"asignacion_id":673,"fecha_gestion":"2025-08-15 19:00:38","tipo_gestion":"contactado","resultado":"INTERESADO","comentarios":"pruebaaaaaaaaa","monto_venta":null,"duracion_llamada":null,"edad_cliente":"25","num_personas":"1","valor_cotizacion":26000,"whatsapp_enviado":"SI","proxima_fecha":null,"cliente_id":"1031","asesor_id":11}
+[15-Aug-2025 19:03:16 Europe/Berlin] Error en crearGestion: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[15-Aug-2025 19:03:16 Europe/Berlin] Datos recibidos: {"asignacion_id":3,"fecha_gestion":"2025-08-15 19:03:16","tipo_gestion":"LLAMADA","resultado":"INTERESADO","comentarios":"Segunda prueba con modelo - 19:03:16","monto_venta":null,"duracion_llamada":5.5,"edad_cliente":35,"num_personas":2,"valor_cotizacion":1500000,"whatsapp_enviado":"SI","proxima_fecha":"2025-08-16 19:03:16","cliente_id":1,"asesor_id":3}
+[15-Aug-2025 19:06:11 Europe/Berlin] PHP Parse error:  syntax error, unexpected token "public" in C:\xampp\htdocs\ventas1.1\models\GestionModel.php on line 12
+[15-Aug-2025 19:13:45 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:13:46 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:13:47 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:13:49 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:14:03 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:41 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:41 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:18:41 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:18:42 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:42 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:18:42 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:18:44 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:45 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:48 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:48 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:18:48 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:18:50 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:54 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:18:56 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:02 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:05 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:34 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:52 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:54 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:58 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:19:58 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:05 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:05 Europe/Berlin] Login exitoso - Usuario: linaRo1, Rol: coordinador, ID: 10
+[15-Aug-2025 19:20:05 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:14 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:29 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:32 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:32 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:39 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:41 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:53 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:53 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:53 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:20:57 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:08 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:11 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:11 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:11 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:16 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:18 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:18 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:21:18 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:22:32 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:22:32 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:22:32 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:32 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:32 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:32 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:39 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:22:39 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:39 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:39 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:39 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:22:42 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:22:48 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:23:07 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:23:13 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:23:26 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:23:45 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:24:38 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:24:49 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:24:55 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:24:56 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:25:04 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:25:43 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:26:15 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:26:28 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:26:30 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:27:22 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:27:37 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:27:50 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:28:33 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:28:37 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:28:37 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Warning:  Undefined array key "nombre" in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:37 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\ventas1.1\views\asesor_dashboard.php on line 641
+[15-Aug-2025 19:28:45 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:28:48 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:31:21 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:32:46 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:32:46 Europe/Berlin] Login exitoso - Usuario: nicolDa3, Rol: asesor, ID: 12
+[15-Aug-2025 19:32:46 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:36:03 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:37:38 Europe/Berlin] Conexión a la base de datos exitosa
+[15-Aug-2025 19:37:52 Europe/Berlin] Conexión a la base de datos exitosa
